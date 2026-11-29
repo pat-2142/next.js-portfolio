@@ -9,14 +9,15 @@ export const experienceList: ExperienceProps[] = [
       startDate: "October 2024",
       endDate: "Present",
       responsibilities: [
-        "Own L1 security operations for an enterprise client environment of 80+ Wazuh agents spanning Windows Server, Red Hat Enterprise Linux, AIX, and CentOS, processing 800,000–900,000 security events per day.",
-        "Cover the full estate within a small in-house security team, owning the client SecOps reporting function end to end.",
+        "Own L1 security operations for an enterprise client environment of 90+ Wazuh agents spanning Windows Server, Red Hat Enterprise Linux, AIX, and CentOS, processing 800,000–900,000 security events per day.",
         "Act as primary client-facing contact for security operations, coordinating incident escalation and remediation between the client and an offshore L2/L3 team across a 3.5-hour time zone gap.",
+        "Investigated a web-based attack campaign originating from a single source IP, establishing scope and coordinating response with the client and offshore team.",
+        "Triage CVE vulnerability findings across the estate, assessing exposure and coordinating remediation guidance with the client.",
+        "Review Wazuh Security Configuration Assessment (SCA) results, based on CIS Benchmarks, to identify hardening gaps.",
+        "Cover the full estate within a small in-house security team, owning the client SecOps reporting function end to end.",
         "Produce daily, weekly, and monthly SecOps reports covering detection findings, alert severity distribution, endpoint health, and remediation recommendations for client stakeholders.",
         "Drove the automation of daily SecOps reporting using a Python tool, cutting report production from 1–2 hours to 15–40 minutes on a recurring daily task.",
         "Documented the SecOps reporting process inherited from the L2/L3 team to make it repeatable, establishing the basis for that automation and freeing time for deeper analysis of alert data.",
-        "Triage CVE vulnerability findings across the estate, assessing exposure and coordinating remediation guidance with the client.",
-        "Investigated a web-based attack campaign originating from a single source IP, establishing scope and coordinating response with the client and offshore team.",
         "Monitor endpoint agent health and connectivity across the fleet, identifying and resolving agent disconnections to maintain continuous visibility."
       ]
     },
@@ -56,11 +57,19 @@ export const skillsList: SkillProps[] = [
         details: [
             "SIEM Deployment & Configuration (Wazuh)", "Alert Triage", "Threat Detection",
             "Log Analysis & Correlation", "Incident Response", "Endpoint Security",
-            "File Integrity Monitoring (FIM)", "Vulnerability Management", "CVE Triage", "SOC Operations"
+            "File Integrity Monitoring (FIM)", "L2/L3 Escalation Coordination", "SOC Operations"
         ]
     },
     {
         id: 2,
+        domain: "Vulnerability & Hardening",
+        details: [
+            "Vulnerability Management", "CVE Triage", "Security Configuration Assessment (Wazuh SCA)",
+            "CIS Benchmarks", "Remediation Coordination"
+        ]
+    },
+    {
+        id: 3,
         domain: "Detection Engineering",
         details: [
             "Custom Detection Rule Development", "Correlation Rule Design", "MITRE ATT&CK Mapping",
@@ -69,7 +78,7 @@ export const skillsList: SkillProps[] = [
         ]
     },
     {
-        id: 3,
+        id: 4,
         domain: "Telemetry & Logging",
         details: [
             "Windows Security Event Log", "Sysmon", "PowerShell Module & Script Block Logging",
@@ -78,14 +87,14 @@ export const skillsList: SkillProps[] = [
         ]
     },
     {
-        id: 4,
+        id: 5,
         domain: "Platforms & Systems",
         details: [
             "Windows Server", "Red Hat Enterprise Linux", "AIX", "CentOS", "Ubuntu Server"
         ]
     },
     {
-        id: 5,
+        id: 6,
         domain: "Cloud & Infrastructure",
         details: [
             "Amazon Web Services (AWS)", "Oracle Cloud Infrastructure (OCI)", "Identity & Access Management (IAM)",
@@ -93,7 +102,7 @@ export const skillsList: SkillProps[] = [
         ]
     },
     {
-        id: 6,
+        id: 7,
         domain: "Automation & Reporting",
         details: [
             "Python Security Automation", "Process Documentation", "Security Incident Reporting",
@@ -101,10 +110,17 @@ export const skillsList: SkillProps[] = [
         ]
     },
     {
-        id: 7,
+        id: 8,
         domain: "Software Engineering",
         details: [
             "SDLC", "Application Architecture", "React & Next.js", "Secure Coding", "SQL", "Git & Version Control"
+        ]
+    },
+    {
+        id: 9,
+        domain: "Currently Learning (SC-200)",
+        details: [
+            "Microsoft Defender XDR", "Microsoft Sentinel", "Kusto Query Language (KQL)"
         ]
     }
 ]
